@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi there, I'm Nugi Nugroho! 👋
 
-<!--
-**NugiNugroho05/NugiNugroho05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A passionate **Full Stack Developer** and **Digital Content Creator** based in Indonesia. Currently in my final year at **CCIT FTUI** and **Asia e University Malaysia**. I blend technical problem-solving with creative visual storytelling to build engaging digital experiences.
 
-Here are some ideas to get you started:
+This repository contains the source code for my personal portfolio website, designed with a clean, minimalist aesthetic (White & Baby Blue).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tech Stack & Tools
+
+* **Frontend & Mobile:** Flutter, HTML, CSS
+* **Backend:** CodeIgniter 4, Spring Boot
+* **Database:** MySQL, MongoDB
+* **UI/UX Design:** Figma
+* **Creative/Media:** Adobe Premiere Pro, After Effects (Videography & Editing)
+
+## 📁 Featured Projects
+
+1. **Cafeshop Website (v1 & v2):** Fullstack web application with menu showcase, online ordering, and table reservation systems.
+2. **Automotive & Spare Parts E-Commerce:** A platform for buying and selling quality used cars and automotive parts.
+3. **Personal Portfolio:** This current clean & minimalist website to showcase my academic and professional journey.
+
+## 🌟 Experience & Leadership
+
+* **Eastside Garage:** Founder & Content Creator. Evolved from a gaming profile (Roblox Car Driving Indonesia) into a quality used car business, blending automotive passion with content creation and videography.
+* **CCIT Squad:** Head of Publication & Documentation | Campus Spokesperson.
+* **Campus Volunteer Work:**
+  * CCIT Festival / Artventera: Head of Publication & Documentation.
+  * Induction Days: Vice Head of Publication & Documentation.
+
+## 📱 Let's Connect!
+
+* **Instagram:** [@mhmmdnugrohoo] | [@eastsidegarage] | [@eastsidegarage.auto]
+* **TikTok:** [@nuginugroho05] | [@eastsidegarageofficial]
+* **YouTube:** [Nugi Nugroho]
+* **Email:** [nuginugroho5maret@gmail.com]
