@@ -10,7 +10,7 @@ This repository contains the source code for my personal portfolio website, desi
 * **Backend:** CodeIgniter 4, Spring Boot
 * **Database:** MySQL, MongoDB
 * **UI/UX Design:** Figma
-* **Creative/Media:** Adobe Premiere Pro, After Effects (Videography & Editing)
+* **Creative/Media:** Capcut, Adobe Premiere Pro, After Effects (Videography & Editing)
 
 ## 📁 Featured Projects
 
