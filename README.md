@@ -28,7 +28,7 @@ This repository contains the source code for my personal portfolio website, desi
 
 ## 📱 Let's Connect!
 
-* **Instagram:** [@mhmmdnugrohoo] | [@ngaragestudio]
-* **TikTok:** [@nuginugroho05] | [@ngaragestudio]
+* **Instagram:** [@mhmmdnugrohoo] | [@ng.sstudioo]
+* **TikTok:** [@nuginugroho05] | [@ngstudiooo]
 * **YouTube:** [Nugi Nugroho]
 * **Email:** [nuginugroho5maret@gmail.com]
